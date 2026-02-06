@@ -46,7 +46,6 @@
             },
 
             _getContextPath: function () {
-                // Extract context path from URL parameters or use default
                 var urlParams = new URLSearchParams(window.location.search);
                 return urlParams.get("contextPath") || "/api/context";
             },

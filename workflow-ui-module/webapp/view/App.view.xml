@@ -142,11 +142,12 @@
                             <Input value="{context>/createdBy}" />
                             <Label text="RejectReason" />
                             <Input value="{context>/rejectReason}" />
+                            <VBox height="8rem"></VBox>
 
-                            <Button 
+                            <!-- <Button 
                                 text="Submit"
                                 enabled="{context>/isButtonEnabled}" 
-                                press=".onSubmitForm"/>
+                                press=".onSubmitForm"/> -->
                         </form:content>
                     </form:SimpleForm>
                 </ScrollContainer>
