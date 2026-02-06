@@ -129,6 +129,11 @@
                     "title": "Business Partner",
                     "description": "Business Partner"
                 },
+                "businesspartnername1": {
+                    "type": "string",
+                    "title": "Business Partner Name1",
+                    "description": "Business Partner Name1"
+                },
                 "businesspartnercategory": {
                     "type": "string",
                     "title": "Business Partner Category",
@@ -373,6 +378,11 @@
                     "type": "string",
                     "title": "Customer Tax Classification",
                     "description": "Customer Tax Classification"
+                },
+                "approved": {
+                    "type": "boolean",
+                    "title": "Approved",
+                    "description": "Approval status"
                 }
             }
         },
@@ -384,6 +394,11 @@
                     "title": "Business Partner",
                     "description": "Business Partner"
                 },
+                "businesspartnername1": {
+                    "type": "string",
+                    "title": "Business Partner Name1",
+                    "description": "Business Partner Name1"
+                },
                 "businesspartnercategory": {
                     "type": "string",
                     "title": "Business Partner Category",
@@ -628,6 +643,11 @@
                     "type": "string",
                     "title": "Customer Tax Classification",
                     "description": "Customer Tax Classification"
+                },
+                "approved": {
+                    "type": "boolean",
+                    "title": "Approved",
+                    "description": "Approval status"
                 }
             }
         }

@@ -174,26 +174,47 @@ sap.ui.define(
         },
 
         completeTask: function (approvalStatus) {
+          // Determine outcome ID based on approval status
+          var sOutcomeId = approvalStatus ? "approve" : "reject";
+
           var contextData = this.getModel("context").getData();
-          
+
+          // Set both approved (boolean) and decision (outcome ID)
           contextData.approved = approvalStatus;
-          
+          contextData.decision = sOutcomeId;
+
           this.getModel("context").setData(contextData);
-          
-          this._patchTaskInstance();
+
+          this._patchTaskInstance(sOutcomeId);
           this._refreshTaskList();
         },
 
-        _patchTaskInstance: function () {
+        _patchTaskInstance: function (sOutcomeId) {
           var contextData = this.getModel("context").getData();
-          
-          // Transform back to capitalized for workflow
-          var transformedData = this._transformToCapitalized(contextData);
-          
+
+          // Ensure decision is set in context
+          if (!contextData.decision) {
+            contextData.decision = sOutcomeId;
+          }
+
+          // CRITICAL: Nest data under form_submit_1 to match workflow script expectations
+          // The Script Task accesses data as $.context.form_submit_1.businesspartner (lowercase)
           var data = {
-            status: "COMPLETED",
-            context: transformedData
+            status: "COMPLETED",           // Required by workflow runtime
+            decision: sOutcomeId,          // Required at root level for outcome routing (approve/reject)
+            context: {
+              form_submit_1: contextData   // Nested for Script Task access
+            }
           };
+
+          // DEBUG: Log the data being sent to workflow
+          console.log("=== SENDING TO WORKFLOW ===");
+          console.log("Decision (outcome):", sOutcomeId);
+          console.log("Approved field value:", contextData.approved);
+          console.log("Businesspartner:", contextData.businesspartner);
+          console.log("Nested under form_submit_1:", data.context.form_submit_1);
+          console.log("Full payload:", JSON.stringify(data, null, 2));
+          console.log("==========================");
 
           jQuery.ajax({
             url: this._getTaskInstancesBaseURL(),
@@ -206,9 +227,11 @@ sap.ui.define(
             },
             success: function(result) {
               console.log("Task completed successfully");
+              console.log("Response:", result);
             },
             error: function(xhr, status, error) {
               console.error("Failed to complete task:", error);
+              console.error("Response:", xhr.responseText);
               sap.m.MessageBox.error("Failed to complete task: " + error);
             }
           });

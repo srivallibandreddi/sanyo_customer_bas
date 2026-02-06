@@ -40,6 +40,8 @@
 
                             <Label text="BusinessPartner" />
                             <Input value="{context>/businesspartner}" />
+                            <Label text="BusinessPartnerName1" />
+                            <Input value="{context>/businesspartnername1}" />
                             <Label text="BusinessPartnerCategory" />
                             <Input value="{context>/businesspartnercategory}" />
                             <Label text="SearchTerm1" />
