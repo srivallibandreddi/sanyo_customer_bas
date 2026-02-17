@@ -46,6 +46,70 @@
                             <Input value="{context>/businesspartnercategory}" />
                             <Label text="SearchTerm1" />
                             <Input value="{context>/searchterm1}" />
+                            <Label text="Create BP Role 1" />
+                                <Select selectedKey="{context>/CreateBPRole1}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Create BP Role 1 --" />
+                                        <core:Item key="FLCU00" text="FLCU00" />
+                                        </items>
+                                </Select>
+                                <Label text="Create BP Role 2" />
+                                <Select selectedKey="{context>/CreateBPRole2}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Create BP Role 2 --" />
+                                        <core:Item key="FLCU01" text="FLCU01" />
+                                        </items>
+                                </Select>
+                                <Label text="Title" />
+                                <Select selectedKey="{context>/TitleTitle}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Title --" />
+                                        <core:Item key="003" text="003" />
+                                        </items>
+                                </Select>
+                                <Label text="Category" />
+                                <Select selectedKey="{context>/Category}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Category --" />
+                                        <core:Item key="IN3" text="IN3" />
+                                        </items>
+                                </Select>
+                                <Label text="Company Code" />
+                                <Select selectedKey="{context>/companyCode}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Company Code --" />
+                                        <core:Item key="SSMI" text="SSMI" />
+                                        </items>
+                                </Select>
+                                <Label text="Sales.Org" />
+                                <Select selectedKey="{context>/SalesOrg}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Sales.Org --" />
+                                        <core:Item key="SSMI" text="SSMI" />
+                                        </items>
+                                </Select>
+                                <Label text="Currency" />
+                                <Select selectedKey="{context>/Currency}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Currency --" />
+                                        <core:Item key="INR" text="INR" />
+                                        </items>
+                                </Select>
+                                <Label text="Customer Priceing Procedure" />
+                                <Select selectedKey="{context>/CustomerPriceingProcedure}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Customer Priceing Procedure --" />
+                                        <core:Item key="01" text="01" />
+                                        </items>
+                                </Select>
                             <Label text="OrganizationBPName1" />
                             <Input value="{context>/organizationbpname1}" />
                             <Label text="OrganizationBPName2" />
@@ -67,7 +131,63 @@
                             <Label text="Language" />
                             <Input value="{context>/language}" />
                             <Label text="Region" />
-                            <Input value="{context>/region}" />
+                                <Select
+                                    id="RegionSelect"
+                                    selectedKey="{context>/Region}"
+                                    change=".onRegionChange">
+                                    <items>
+                                    <core:Item key="" text="-- Select Region --" />
+                                    <core:Item key="01" text="01 Jammu and Kashmir" />
+                                    <core:Item key="02" text="02 Himachal Pradesh" />
+                                    <core:Item key="03" text="03 Punjab" />
+                                    <core:Item key="04" text="04 Chandigarh" />
+                                    <core:Item key="05" text="05 Uttarakhand" />
+                                    <core:Item key="06" text="06 Haryana" />
+                                    <core:Item key="07" text="07 Delhi" />
+                                    <core:Item key="08" text="08 Rajasthan" />
+                                    <core:Item key="09" text="09 Uttar Pradesh" />
+                                    <core:Item key="10" text="10 Bihar" />
+                                    <core:Item key="11" text="11 Sikkim" />
+                                    <core:Item key="12" text="12 Arunachal Pradesh" />
+                                    <core:Item key="13" text="13 Nagaland" />
+                                    <core:Item key="14" text="14 Manipur" />
+                                    <core:Item key="15" text="15 Mizoram" />
+                                    <core:Item key="16" text="16 Tripura" />
+                                    <core:Item key="17" text="17 Meghalaya" />
+                                    <core:Item key="18" text="18 Assam" />
+                                    <core:Item key="19" text="19 West Bengal" />
+                                    <core:Item key="20" text="20 Jharkhand" />
+                                    <core:Item key="21" text="21 Odisha" />
+                                    <core:Item key="22" text="22 Chattisgarh" />
+                                    <core:Item key="23" text="23 Madhya Pradesh" />
+                                    <core:Item key="24" text="24 Gujarat" />
+                                    <core:Item key="26" text="26 Dadra and Nagar Haveli" />
+                                    <core:Item key="27" text="27 Maharashtra" />
+                                    <core:Item key="29" text="29 Karnataka" />
+                                    <core:Item key="30" text="30 Goa" />
+                                    <core:Item key="31" text="31 Lakshadweep" />
+                                    <core:Item key="32" text="32 Kerala" />
+                                    <core:Item key="33" text="33 Tamil Nadu" />
+                                    <core:Item key="34" text="34 Puducherry" />
+                                    <core:Item key="35" text="35 Andaman and Nicobar" />
+                                    <core:Item key="36" text="36 Telangana" />
+                                    <core:Item key="37" text="37 Andhra Pradesh" />
+                                    <core:Item key="38" text="38 Ladakh" />
+                                      </items>
+                                </Select>
+                            <Label text="GST Number" />
+                                <Input
+                                    id="TaxNumberInput"
+                                    value="{context>/TaxNumberLog}"
+                                    liveChange=".onTaxNumberChange"
+                                    maxLength="15" />
+                            <Label text="PAN NO" />
+                                    <Input
+                                        id="PANInput"
+                                        value="{context>/PANNo}"
+                                        liveChange=".onPANChange"
+                                        maxLength="10"
+                                        />
                             <Label text="EmailAddress" />
                             <Input value="{context>/emailaddress}" />
                             <Label text="PhoneNumber" />
@@ -82,20 +202,123 @@
                             <Input value="{context>/bankaccount}" />
                             <Label text="BankCountryKey" />
                             <Input value="{context>/bankcountrykey}" />
-                            <Label text="CustomerAccountGroup" />
-                            <Input value="{context>/customeraccountgroup}" />
-                            <Label text="CompanyCode" />
-                            <Input value="{context>/companycode}" />
-                            <Label text="ReconciliationAccount" />
-                            <Input value="{context>/reconciliationaccount}" />
+                            <Label text="Customer Account Assignment Group" />
+                            <Input value="{context>/customeraccountassignmentgroup}" />
+                            <Label text="Reconciliation Account" />
+                                <Select selectedKey="{context>/reconciliationaccount}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select ReconciliationAccount --" />
+                                        <core:Item key="12050000" text="12050000 Advances Received From Customers" />
+                                        <core:Item key="12059999" text="12059999 Dpaymnt Req Customer" />
+                                        <core:Item key="20420010" text="20420010 Recoverable Expenses - Others" />
+                                        <core:Item key="20420030" text="20420030 Tds Receivable FY 23-24" />
+                                        <core:Item key="20420041" text="20420041 TCS Receivable 2023-24" />
+                                        <core:Item key="21100000" text="21100000 Sundry Debtor - Subsidiary Associate Company" />
+                                        <core:Item key="21100010" text="21100010 Sundry Debtors - Local Trade" />
+                                        <core:Item key="21100020" text="21100020 Sundry Debtors - Local Others" />
+                                        <core:Item key="21100030" text="21100030 Sundry Debtors - Foreign" />
+                                        </items>
+                                </Select>
+                                <Label text="Payment Terms" />
+                                <Select selectedKey="{context>/PaymentTerms}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Payment Terms --" />
+                                        <core:Item key="0001" text="Payable immediately Due net" />
+                                        <core:Item key="0002" text="within 14 days 2 % cash discount" />
+                                        <core:Item key="0003" text="within 14 days 3 % cash discount" />
+                                        <core:Item key="0004" text="Payable immediately Due net" />
+                                        <core:Item key="0005" text="Payable immediately Due net" />
+                                        <core:Item key="0006" text="Before End of the month 4 % cash discount" />
+                                        <core:Item key="0007" text="For Invoicing up to 15 of Month" />
+                                        <core:Item key="0008" text="For Invoicing up to 15 of Month" />
+                                        <core:Item key="0009" text="Payable in 3 partial amounts" />
+                                        <core:Item key="AD04" text="50% advance with order balance against Proforma Invoice" />
+                                        <core:Item key="AD05" text="25% advance with order balance against Proforma Invoice" />
+                                        <core:Item key="AD06" text="20% advance with order balance against Proforma Invoice" />
+                                        <core:Item key="AD08" text="10% advance with order balance against Proforma Invoice" />
+                                        <core:Item key="AP03" text="25% advance, balance against acceptance of material" />
+                                        <core:Item key="AP05" text="Against documents and acceptance of materials" />
+                                        <core:Item key="AP06" text="On material acceptance, within 15 days" />
+                                        <core:Item key="AP07" text="On material acceptance, within 30 days" />
+                                        <core:Item key="AP14" text="Letter of Credit, 180 days usance" />
+                                        <core:Item key="AP18" text="Direct against documents 180 days usance" />
+                                        <core:Item key="AP19" text="Direct against documents 60 days usance" />
+                                        <core:Item key="AP21" text="Direct against documents" />
+                                        <core:Item key="AP37" text="Within 34 days due document date" />
+                                        <core:Item key="AP38" text="75% advance, balance 15 days from receipt of material" />
+                                        <core:Item key="AR04" text="21 days from invoice date" />
+                                        <core:Item key="AR05" text="60 days from invoice date" />
+                                        <core:Item key="AR06" text="90 days from invoice date" />
+                                        <core:Item key="AR10" text="150 days from invoice date" />
+                                        <core:Item key="AR11" text="180 days from invoice date" />
+                                        <core:Item key="AR12" text="105 days from invoice date" />
+                                        <core:Item key="AR22" text="LC with 180 days usance" />
+                                        <core:Item key="AR25" text="37 days from invoice date" />
+                                        <core:Item key="AR28" text="40 days from invoice date" />
+                                        <core:Item key="B004" text="BAS – 30 days from date of receipt" />
+                                        <core:Item key="BG01" text="Payment against Bank Guarantee" />
+                                        <core:Item key="C003" text="As per note given below" />
+                                        <core:Item key="C004" text="100% advance along with Purchase Order" />
+                                        <core:Item key="C005" text="Full payment on completion of job and certification" />
+                                        <core:Item key="C006" text="30% advance with PO, balance on proforma before dispatch" />
+                                        <core:Item key="C007" text="50% advance with PO, balance on proforma before dispatch" />
+                                        <core:Item key="C010" text="20% advance along with PO" />
+                                        <core:Item key="C011" text="Full payment against receipt of material" />
+                                        <core:Item key="CAD" text="Cash against documents" />
+                                        <core:Item key="CC01" text="Cash on delivery" />
+                                        <core:Item key="CD04" text="Direct remittance" />
+                                        <core:Item key="CL01" text="Letter of Credit" />
+                                        <core:Item key="EX23" text="LC at sight" />
+                                        <core:Item key="FL01" text="Letter of Credit" />
+                                        <core:Item key="NT00" text="Payable immediately due net" />
+                                        <core:Item key="NT08" text="Within 8 days due net" />
+                                        <core:Item key="NT15" text="Within 15 days due net" />
+                                        <core:Item key="NT30" text="Within 30 days due net" />
+                                        <core:Item key="NT45" text="Within 45 days due net" />
+                                        <core:Item key="NT60" text="Within 60 days due net" />
+                                        <core:Item key="Z001" text="Due in 15 days" />
+                                        <core:Item key="Z004" text="Due in 30 days" />
+                                        <core:Item key="Z005" text="Due in 45 days" />
+                                        <core:Item key="Z006" text="Payment immediate" />
+                                        <core:Item key="ZP01" text="PDC Cheque 30 days due net" />
+                                        <core:Item key="ZP02" text="PDC Cheque 60 days due net" />
+                                        <core:Item key="ZP03" text="PDC Cheque 64 days" />
+                                        <core:Item key="ZP04" text="PDC Cheque 45 days due net" />
+                                        <core:Item key="ZP05" text="PDC Cheque 90 days due net" />
+                                        <core:Item key="ZP06" text="PDC Cheque 75 days due net" />
+                                        <core:Item key="ZP07" text="Cash discount 1.5%" />
+                                        <core:Item key="ZP08" text="Cash discount 2%" />
+                                        </items>
+                                </Select>
+
                             <Label text="PaymentTerms" />
                             <Input value="{context>/paymentterms}" />
                             <Label text="SalesOrganization" />
                             <Input value="{context>/salesorganization}" />
-                            <Label text="DistributionChannel" />
-                            <Input value="{context>/distributionchannel}" />
-                            <Label text="Division" />
-                            <Input value="{context>/division}" />
+                            <Label text="Distribution Channel" />
+                                <Select selectedKey="{context>/DistributionChannel}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select DistributionChannel --" />
+                                        <core:Item key="C1" text="C1 Direct sale" />
+                                        <core:Item key="C2" text="C2 Arising sale" />
+                                        <core:Item key="C3" text="C3 Subcontracting-MM" />
+                                        <core:Item key="C4" text="C4 Subcontracting-SD" />
+                                        <core:Item key="EX" text="Ex Export" />
+                                        </items>
+                                </Select>
+                                <Label text="Division" />
+                                <Select selectedKey="{context>/Division}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Division --" />
+                                        <core:Item key="D1" text="D1 Steel" />
+                                        <core:Item key="D2" text="D2 Miscellaneous Sales" />
+                                        <core:Item key="D3" text="D3 Scrap" />
+                                        </items>
+                                </Select>
                             <Label text="CustomerPricingProcedure" />
                             <Input value="{context>/customerpricingprocedure}" />
                             <Label text="SalesGroup" />
@@ -105,27 +328,142 @@
                             <Label text="CustomerPriceGroup" />
                             <Input value="{context>/customerpricegroup}" />
                             <Label text="CustomerGroup" />
-                            <Input value="{context>/customergroup}" />
+                            
+                            <Select
+                                selectedKey="{context>/CustomerGroup}"
+                                change=".onSelectChange">
+
+                                <items>
+                                    <core:Item key="" text="-- Select Customer Group --" />
+                                    <core:Item key="1" text="Customer Group 01" />
+                                    <core:Item key="2" text="Customer Group 02" />
+                                    <core:Item key="3" text="Customer Group 03" />
+                                    <core:Item key="4" text="Customer Group 04" />
+                                    <core:Item key="5" text="Customer Group 05" />
+                                    <core:Item key="6" text="Customer Group 06" />
+                                    <core:Item key="7" text="Customer Group 07" />
+                                    <core:Item key="A" text="Auto Tractor" />
+                                    <core:Item key="B" text="Engineering" />
+                                    <core:Item key="B1" text="Industrial Engine" />
+                                    <core:Item key="B2" text="Industrial Gear Box" />
+                                    <core:Item key="B3" text="Injection Molding" />
+                                    <core:Item key="B4" text="Turbine Blade &amp; Other" />
+                                    <core:Item key="B5" text="Windmill Flange" />
+                                    <core:Item key="C" text="Earth Moving" />
+                                    <core:Item key="D" text="Capital Goods" />
+                                    <core:Item key="D1" text="Defence" />
+                                    <core:Item key="E" text="Replacement" />
+                                    <core:Item key="E1" text="Order Shipped" />
+                                    <core:Item key="E2" text="Order In Transit" />
+                                    <core:Item key="E3" text="Order Delivered" />
+                                    <core:Item key="E4" text="Partially Shipped" />
+                                    <core:Item key="F" text="Tool Dies &amp; Moulds" />
+                                    <core:Item key="F2" text="Rings" />
+                                    <core:Item key="F3" text="Rings (Gears)" />
+                                    <core:Item key="F4" text="Rings (Tool)" />
+                                    <core:Item key="F5" text="Rings (Bearings)" />
+                                    <core:Item key="G" text="Fasteners" />
+                                    <core:Item key="G1" text="Govt &amp; Semi Govt." />
+                                    <core:Item key="H" text="Cummins" />
+                                    <core:Item key="I" text="Bearing" />
+                                    <core:Item key="I1" text="Commercial Bearings" />
+                                    <core:Item key="I2" text="Premium Bearings" />
+                                    <core:Item key="J" text="Trader" />
+                                    <core:Item key="K" text="Export" />
+                                    <core:Item key="L" text="Auto / Forge" />
+                                    <core:Item key="L1" text="Auto / Forge - Maruti" />
+                                    <core:Item key="M" text="Sample" />
+                                    <core:Item key="N" text="MFL" />
+                                    <core:Item key="NL" text="No Lapse" />
+                                    <core:Item key="O" text="M &amp;M" />
+                                    <core:Item key="P" text="Tool &amp; Die Steel" />
+                                    <core:Item key="Q" text="Oil, Gas &amp; Mining" />
+                                    <core:Item key="R" text="Rock Drill" />
+                                    <core:Item key="R1" text="Rolls" />
+                                    <core:Item key="T" text="RWF" />
+                                </items>
+                            </Select>
+
                             <Label text="ItemOrderProbabilityInPercent" />
                             <Input value="{context>/itemorderprobabilityinpercent}" />
-                            <Label text="CustomerAccountAssignmentGroup" />
-                            <Input value="{context>/customeraccountassignmentgroup}" />
+                            <Label text="Customer Account Group" />
+                                <Select selectedKey="{context>/customeraccountgroup}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select CustomerAccoutGroup --" />
+                                        <core:Item key="CUST" text="CUST -  SOLD TO PARTY" />
+                                        </items>
+                                </Select>
                             <Label text="PriceListType" />
                             <Input value="{context>/pricelisttype}" />
                             <Label text="ShippingCondition" />
                             <Input value="{context>/shippingcondition}" />
                             <Label text="IncotermsClassification" />
                             <Input value="{context>/incotermsclassification}" />
+                            <Label text="Incoterms" />
+                                <Select selectedKey="{context>/Incoterms}"
+                                change=".onSelectChange">
+                                    <items>
+                                        <core:Item key="" text="-- Select Incoterms --" />
+                                        <core:Item key="1" text="Ex-Works Freight to pay" />
+                                        <core:Item key="002" text="F.O.R.tptr.godown-yr end FTPay" />
+                                        <core:Item key="4" text="Free del.to stores-Frgt.paid" />
+                                        <core:Item key="5" text="Free on Board. Freight to Pay" />
+                                        <core:Item key="AIR" text="AIR SHIPMENT" />
+                                        <core:Item key="C&amp;F" text="Cost &amp; Freight" />
+                                        <core:Item key="C&amp;I" text="Cost &amp; Insurance" />
+                                        <core:Item key="CFR" text="Costs and Freight" />
+                                        <core:Item key="CIF" text="Costs, Insurance &amp; Freight" />
+                                        <core:Item key="CIP" text="Carriage and Insurance Paid to" />
+                                        <core:Item key="CNF" text="Cost &amp; Freight" />
+                                        <core:Item key="CPT" text="Carriage Paid to" />
+                                        <core:Item key="DAF" text="Delivered at Frontier" />
+                                        <core:Item key="DAP" text="Delivered at Place" />
+                                        <core:Item key="DAT" text="Delivered at Terminal" />
+                                        <core:Item key="DDP" text="Delivered Duty Paid" />
+                                        <core:Item key="DDR" text="Door delivery" />
+                                        <core:Item key="DDU" text="Delivered Duty Unpaid" />
+                                        <core:Item key="DEQ" text="Delivered ex Quay (duty paid)" />
+                                        <core:Item key="DES" text="Delivered ex Ship" />
+                                        <core:Item key="DPU" text="Delivered at Place Unloaded" />
+                                        <core:Item key="E1" text="E1 sale (CST)" />
+                                        <core:Item key="EXW" text="Ex Works" />
+                                        <core:Item key="FAS" text="Free Alongside Ship" />
+                                        <core:Item key="FCA" text="Free Carrier" />
+                                        <core:Item key="FD" text="Free Delivery" />
+                                        <core:Item key="FH" text="Free House" />
+                                        <core:Item key="FOB" text="Free on Board" />
+                                        <core:Item key="FOR" text="FREE ON ROAD" />
+                                        <core:Item key="GDR" text="Godown Delivery" />
+                                        <core:Item key="IM2" text="To Pay" />
+                                        <core:Item key="ME1" text="Bothway Transport on our Acct. "/>
+                                        <core:Item key="ME2" text="Bothway Transport on Your Acct" />
+                                        <core:Item key="ME3" text="ANY SUITABLE TRANSPORT" />
+                                        <core:Item key="ME4" text="EX OUR WORKS" />
+                                        <core:Item key="ME5" text="EX YOUR WORKS" />
+                                        <core:Item key="OXW" text="Ex Our  Works" />
+                                        <core:Item key="ROD" text="ROAD SHIPMENT" />
+                                        <core:Item key="SEA" text="SEA SHIPMENT" />
+                                        <core:Item key="SER" text="SERVICE" />
+                                        <core:Item key="SP1" text="FREIGHT PRE-PAID" />
+                                        <core:Item key="SP2" text="FREIGHT TO PAY"/>
+                                        <core:Item key="SP3" text="EX STORES" />
+                                        <core:Item key="UN" text="Not Free" />
+                                        <core:Item key="YXW" text="Ex Yours Works" />
+                                        <core:Item key="ZC1" text="Paid By EPC" />
+                                        <core:Item key="ZC2" text="Paid By Party" />
+                                        <core:Item key="ZCI" text="Del Kp, Frght &amp; Insu to Buyer" />
+                                        <core:Item key="ZCS" text="Del by Courier" />
+                                        </items>
+                                </Select>
                             <Label text="IncotermsTransferLocation" />
                             <Input value="{context>/incotermstransferlocation}" />
                             <Label text="CustomerPaymentTerms" />
                             <Input value="{context>/customerpaymentterms}" />
                             <Label text="SalesDistrict" />
                             <Input value="{context>/salesdistrict}" />
-                            
                             <Label text="OrderCombinationIsAllowed" />
                             <CheckBox selected="{context>/ordercombinationisallowed}" />
-                            
                             <Label text="Currency" />
                             <Input value="{context>/currency}" />
                             <Label text="PartnerFunction" />
@@ -140,14 +478,10 @@
                             <Input value="{context>/customertaxclassification}" />
                             <Label text="CreatedBy" />
                             <Input value="{context>/createdBy}" />
+
                             <Label text="RejectReason" />
                             <Input value="{context>/rejectReason}" />
                             <VBox height="8rem"></VBox>
-
-                            <!-- <Button 
-                                text="Submit"
-                                enabled="{context>/isButtonEnabled}" 
-                                press=".onSubmitForm"/> -->
                         </form:content>
                     </form:SimpleForm>
                 </ScrollContainer>

@@ -5,7 +5,7 @@
         "type": "application",
         "i18n": "i18n/i18n.properties",
         "applicationVersion": {
-            "version": "0.1.0"
+            "version": "0.1.1"
         },
         "title": "{{appTitle}}",
         "description": "{{appDescription}}",
@@ -126,263 +126,254 @@
             "properties": {
                 "businesspartner": {
                     "type": "string",
-                    "title": "Business Partner",
-                    "description": "Business Partner"
+                    "title": "Business Partner"
                 },
                 "businesspartnername1": {
                     "type": "string",
-                    "title": "Business Partner Name1",
-                    "description": "Business Partner Name1"
+                    "title": "Business Partner Name 1"
                 },
                 "businesspartnercategory": {
                     "type": "string",
-                    "title": "Business Partner Category",
-                    "description": "Business Partner Category"
+                    "title": "Business Partner Category"
                 },
                 "searchterm1": {
                     "type": "string",
-                    "title": "Search Term 1",
-                    "description": "Search Term 1"
+                    "title": "Search Term 1"
+                },
+                "CreateBPRole1": {
+                    "type": "string",
+                    "title": "Create BP Role 1"
+                },
+                "CreateBPRole2": {
+                    "type": "string",
+                    "title": "Create BP Role 2"
+                },
+                "TitleTitle": {
+                    "type": "string",
+                    "title": "Title"
+                },
+                "Category": {
+                    "type": "string",
+                    "title": "Category"
+                },
+                "companyCode": {
+                    "type": "string",
+                    "title": "Company Code"
+                },
+                "SalesOrg": {
+                    "type": "string",
+                    "title": "Sales Organization"
+                },
+                "Currency": {
+                    "type": "string",
+                    "title": "Currency"
+                },
+                "CustomerPriceingProcedure": {
+                    "type": "string",
+                    "title": "Customer Pricing Procedure"
                 },
                 "organizationbpname1": {
                     "type": "string",
-                    "title": "Organization BP Name 1",
-                    "description": "Organization BP Name 1"
+                    "title": "Organization BP Name 1"
                 },
                 "organizationbpname2": {
                     "type": "string",
-                    "title": "Organization BP Name 2",
-                    "description": "Organization BP Name 2"
+                    "title": "Organization BP Name 2"
                 },
                 "to_businesspartnerrole": {
                     "type": "string",
-                    "title": "To Business Partner Role",
-                    "description": "To Business Partner Role"
+                    "title": "Business Partner Role"
                 },
                 "country": {
                     "type": "string",
-                    "title": "Country",
-                    "description": "Country"
+                    "title": "Country"
                 },
                 "cityname": {
                     "type": "string",
-                    "title": "City Name",
-                    "description": "City Name"
+                    "title": "City Name"
                 },
                 "postalcode": {
                     "type": "string",
-                    "title": "Postal Code",
-                    "description": "Postal Code"
+                    "title": "Postal Code"
                 },
                 "streetname": {
                     "type": "string",
-                    "title": "Street Name",
-                    "description": "Street Name"
-                },
-                "createdBy": {
-                    "type": "string",
-                    "title": "Created By",
-                    "description": "Created By"
+                    "title": "Street Name"
                 },
                 "district": {
                     "type": "string",
-                    "title": "District",
-                    "description": "District"
+                    "title": "District"
                 },
                 "housenumber": {
                     "type": "string",
-                    "title": "House Number",
-                    "description": "House Number"
+                    "title": "House Number"
                 },
                 "language": {
                     "type": "string",
-                    "title": "Language",
-                    "description": "Language"
+                    "title": "Language"
                 },
-                "region": {
+                "Region": {
                     "type": "string",
-                    "title": "Region",
-                    "description": "Region"
+                    "title": "Region"
+                },
+                "TaxNumberLog": {
+                    "type": "string",
+                    "title": "GST Number",
+                    "maxLength": 15
+                },
+                "PANNo": {
+                    "type": "string",
+                    "title": "PAN Number",
+                    "maxLength": 10
                 },
                 "emailaddress": {
                     "type": "string",
-                    "title": "Email Address",
-                    "description": "Email Address"
+                    "title": "Email Address"
                 },
                 "phonenumber": {
                     "type": "string",
-                    "title": "Phone Number",
-                    "description": "Phone Number"
+                    "title": "Phone Number"
                 },
                 "bptaxtype": {
                     "type": "string",
-                    "title": "BP Tax Type",
-                    "description": "BP Tax Type"
+                    "title": "BP Tax Type"
                 },
                 "bptaxnumber": {
                     "type": "string",
-                    "title": "BP Tax Number",
-                    "description": "BP Tax Number"
+                    "title": "BP Tax Number"
                 },
                 "banknumber": {
                     "type": "string",
-                    "title": "Bank Number",
-                    "description": "Bank Number"
+                    "title": "Bank Number"
                 },
                 "bankaccount": {
                     "type": "string",
-                    "title": "Bank Account",
-                    "description": "Bank Account"
+                    "title": "Bank Account"
                 },
                 "bankcountrykey": {
                     "type": "string",
-                    "title": "Bank Country Key",
-                    "description": "Bank Country Key"
-                },
-                "companycode": {
-                    "type": "string",
-                    "title": "Company Code",
-                    "description": "Company Code"
-                },
-                "customeraccountgroup": {
-                    "type": "string",
-                    "title": "Customer Account Group",
-                    "description": "Customer Account Group"
-                },
-                "reconciliationaccount": {
-                    "type": "string",
-                    "title": "Reconciliation Account",
-                    "description": "Reconciliation Account"
-                },
-                "paymentterms": {
-                    "type": "string",
-                    "title": "Payment Terms",
-                    "description": "Payment Terms"
-                },
-                "salesorganization": {
-                    "type": "string",
-                    "title": "Sales Organization",
-                    "description": "Sales Organization"
-                },
-                "distributionchannel": {
-                    "type": "string",
-                    "title": "Distribution Channel",
-                    "description": "Distribution Channel"
-                },
-                "division": {
-                    "type": "string",
-                    "title": "Division",
-                    "description": "Division"
-                },
-                "customerpricingprocedure": {
-                    "type": "string",
-                    "title": "Customer Pricing Procedure",
-                    "description": "Customer Pricing Procedure"
-                },
-                "salesgroup": {
-                    "type": "string",
-                    "title": "Sales Group",
-                    "description": "Sales Group"
-                },
-                "salesoffice": {
-                    "type": "string",
-                    "title": "Sales Office",
-                    "description": "Sales Office"
-                },
-                "customerpricegroup": {
-                    "type": "string",
-                    "title": "Customer Price Group",
-                    "description": "Customer Price Group"
-                },
-                "customergroup": {
-                    "type": "string",
-                    "title": "Customer Group",
-                    "description": "Customer Group"
-                },
-                "itemorderprobabilityinpercent": {
-                    "type": "string",
-                    "title": "Item Order Probability In Percent",
-                    "description": "Item Order Probability In Percent"
+                    "title": "Bank Country Key"
                 },
                 "customeraccountassignmentgroup": {
                     "type": "string",
-                    "title": "Customer Account Assignment Group",
-                    "description": "Customer Account Assignment Group"
+                    "title": "Customer Account Assignment Group"
+                },
+                "reconciliationaccount": {
+                    "type": "string",
+                    "title": "Reconciliation Account"
+                },
+                "PaymentTerms": {
+                    "type": "string",
+                    "title": "Payment Terms"
+                },
+                "paymentterms": {
+                    "type": "string",
+                    "title": "Payment Terms (Input)"
+                },
+                "salesorganization": {
+                    "type": "string",
+                    "title": "Sales Organization"
+                },
+                "DistributionChannel": {
+                    "type": "string",
+                    "title": "Distribution Channel"
+                },
+                "Division": {
+                    "type": "string",
+                    "title": "Division"
+                },
+                "customerpricingprocedure": {
+                    "type": "string",
+                    "title": "Customer Pricing Procedure"
+                },
+                "salesgroup": {
+                    "type": "string",
+                    "title": "Sales Group"
+                },
+                "salesoffice": {
+                    "type": "string",
+                    "title": "Sales Office"
+                },
+                "customerpricegroup": {
+                    "type": "string",
+                    "title": "Customer Price Group"
+                },
+                "CustomerGroup": {
+                    "type": "string",
+                    "title": "Customer Group"
+                },
+                "itemorderprobabilityinpercent": {
+                    "type": "string",
+                    "title": "Item Order Probability (%)"
+                },
+                "customeraccountgroup": {
+                    "type": "string",
+                    "title": "Customer Account Group"
                 },
                 "pricelisttype": {
                     "type": "string",
-                    "title": "Price List Type",
-                    "description": "Price List Type"
+                    "title": "Price List Type"
                 },
                 "shippingcondition": {
                     "type": "string",
-                    "title": "Shipping Condition",
-                    "description": "Shipping Condition"
+                    "title": "Shipping Condition"
                 },
                 "incotermsclassification": {
                     "type": "string",
-                    "title": "Incoterms Classification",
-                    "description": "Incoterms Classification"
+                    "title": "Incoterms Classification"
+                },
+                "Incoterms": {
+                    "type": "string",
+                    "title": "Incoterms"
                 },
                 "incotermstransferlocation": {
                     "type": "string",
-                    "title": "Incoterms Transfer Location",
-                    "description": "Incoterms Transfer Location"
+                    "title": "Incoterms Transfer Location"
                 },
                 "customerpaymentterms": {
                     "type": "string",
-                    "title": "Customer Payment Terms",
-                    "description": "Customer Payment Terms"
+                    "title": "Customer Payment Terms"
                 },
                 "salesdistrict": {
                     "type": "string",
-                    "title": "Sales District",
-                    "description": "Sales District"
+                    "title": "Sales District"
                 },
                 "ordercombinationisallowed": {
                     "type": "boolean",
-                    "title": "Order Combination Is Allowed",
-                    "description": "Order Combination Is Allowed"
+                    "title": "Order Combination Allowed"
                 },
                 "currency": {
                     "type": "string",
-                    "title": "Currency",
-                    "description": "Currency"
+                    "title": "Currency"
+                },
+                "partnerfunction": {
+                    "type": "string",
+                    "title": "Partner Function"
+                },
+                "bpcustomernumber": {
+                    "type": "string",
+                    "title": "BP Customer Number"
+                },
+                "departurecountry": {
+                    "type": "string",
+                    "title": "Departure Country"
+                },
+                "customertaxcategory": {
+                    "type": "string",
+                    "title": "Customer Tax Category"
+                },
+                "customertaxclassification": {
+                    "type": "string",
+                    "title": "Customer Tax Classification"
+                },
+                "createdBy": {
+                    "type": "string",
+                    "title": "Created By"
                 },
                 "rejectReason": {
                     "type": "string",
                     "title": "Reject Resaon",
                     "description": "Reject Resaon"
-                },
-                "partnerfunction": {
-                    "type": "string",
-                    "title": "Partner Function",
-                    "description": "Partner Function"
-                },
-                "bpcustomernumber": {
-                    "type": "string",
-                    "title": "BP Customer Number",
-                    "description": "BP Customer Number"
-                },
-                "departurecountry": {
-                    "type": "string",
-                    "title": "Departure Country",
-                    "description": "Departure Country"
-                },
-                "customertaxcategory": {
-                    "type": "string",
-                    "title": "Customer Tax Category",
-                    "description": "Customer Tax Category"
-                },
-                "customertaxclassification": {
-                    "type": "string",
-                    "title": "Customer Tax Classification",
-                    "description": "Customer Tax Classification"
-                },
-                "approved": {
-                    "type": "boolean",
-                    "title": "Approved",
-                    "description": "Approval status"
                 }
             }
         },
@@ -391,263 +382,254 @@
             "properties": {
                 "businesspartner": {
                     "type": "string",
-                    "title": "Business Partner",
-                    "description": "Business Partner"
+                    "title": "Business Partner"
                 },
                 "businesspartnername1": {
                     "type": "string",
-                    "title": "Business Partner Name1",
-                    "description": "Business Partner Name1"
+                    "title": "Business Partner Name 1"
                 },
                 "businesspartnercategory": {
                     "type": "string",
-                    "title": "Business Partner Category",
-                    "description": "Business Partner Category"
+                    "title": "Business Partner Category"
                 },
                 "searchterm1": {
                     "type": "string",
-                    "title": "Search Term 1",
-                    "description": "Search Term 1"
+                    "title": "Search Term 1"
+                },
+                "CreateBPRole1": {
+                    "type": "string",
+                    "title": "Create BP Role 1"
+                },
+                "CreateBPRole2": {
+                    "type": "string",
+                    "title": "Create BP Role 2"
+                },
+                "TitleTitle": {
+                    "type": "string",
+                    "title": "Title"
+                },
+                "Category": {
+                    "type": "string",
+                    "title": "Category"
+                },
+                "companyCode": {
+                    "type": "string",
+                    "title": "Company Code"
+                },
+                "SalesOrg": {
+                    "type": "string",
+                    "title": "Sales Organization"
+                },
+                "Currency": {
+                    "type": "string",
+                    "title": "Currency"
+                },
+                "CustomerPriceingProcedure": {
+                    "type": "string",
+                    "title": "Customer Pricing Procedure"
                 },
                 "organizationbpname1": {
                     "type": "string",
-                    "title": "Organization BP Name 1",
-                    "description": "Organization BP Name 1"
+                    "title": "Organization BP Name 1"
                 },
                 "organizationbpname2": {
                     "type": "string",
-                    "title": "Organization BP Name 2",
-                    "description": "Organization BP Name 2"
+                    "title": "Organization BP Name 2"
                 },
                 "to_businesspartnerrole": {
                     "type": "string",
-                    "title": "To Business Partner Role",
-                    "description": "To Business Partner Role"
+                    "title": "Business Partner Role"
                 },
                 "country": {
                     "type": "string",
-                    "title": "Country",
-                    "description": "Country"
+                    "title": "Country"
                 },
                 "cityname": {
                     "type": "string",
-                    "title": "City Name",
-                    "description": "City Name"
+                    "title": "City Name"
                 },
                 "postalcode": {
                     "type": "string",
-                    "title": "Postal Code",
-                    "description": "Postal Code"
+                    "title": "Postal Code"
                 },
                 "streetname": {
                     "type": "string",
-                    "title": "Street Name",
-                    "description": "Street Name"
-                },
-                "createdBy": {
-                    "type": "string",
-                    "title": "Created By",
-                    "description": "Created By"
+                    "title": "Street Name"
                 },
                 "district": {
                     "type": "string",
-                    "title": "District",
-                    "description": "District"
+                    "title": "District"
                 },
                 "housenumber": {
                     "type": "string",
-                    "title": "House Number",
-                    "description": "House Number"
+                    "title": "House Number"
                 },
                 "language": {
                     "type": "string",
-                    "title": "Language",
-                    "description": "Language"
+                    "title": "Language"
                 },
-                "region": {
+                "Region": {
                     "type": "string",
-                    "title": "Region",
-                    "description": "Region"
+                    "title": "Region"
+                },
+                "TaxNumberLog": {
+                    "type": "string",
+                    "title": "GST Number",
+                    "maxLength": 15
+                },
+                "PANNo": {
+                    "type": "string",
+                    "title": "PAN Number",
+                    "maxLength": 10
                 },
                 "emailaddress": {
                     "type": "string",
-                    "title": "Email Address",
-                    "description": "Email Address"
+                    "title": "Email Address"
                 },
                 "phonenumber": {
                     "type": "string",
-                    "title": "Phone Number",
-                    "description": "Phone Number"
+                    "title": "Phone Number"
                 },
                 "bptaxtype": {
                     "type": "string",
-                    "title": "BP Tax Type",
-                    "description": "BP Tax Type"
+                    "title": "BP Tax Type"
                 },
                 "bptaxnumber": {
                     "type": "string",
-                    "title": "BP Tax Number",
-                    "description": "BP Tax Number"
+                    "title": "BP Tax Number"
                 },
                 "banknumber": {
                     "type": "string",
-                    "title": "Bank Number",
-                    "description": "Bank Number"
+                    "title": "Bank Number"
                 },
                 "bankaccount": {
                     "type": "string",
-                    "title": "Bank Account",
-                    "description": "Bank Account"
+                    "title": "Bank Account"
                 },
                 "bankcountrykey": {
                     "type": "string",
-                    "title": "Bank Country Key",
-                    "description": "Bank Country Key"
-                },
-                "companycode": {
-                    "type": "string",
-                    "title": "Company Code",
-                    "description": "Company Code"
-                },
-                "customeraccountgroup": {
-                    "type": "string",
-                    "title": "Customer Account Group",
-                    "description": "Customer Account Group"
-                },
-                "reconciliationaccount": {
-                    "type": "string",
-                    "title": "Reconciliation Account",
-                    "description": "Reconciliation Account"
-                },
-                "paymentterms": {
-                    "type": "string",
-                    "title": "Payment Terms",
-                    "description": "Payment Terms"
-                },
-                "salesorganization": {
-                    "type": "string",
-                    "title": "Sales Organization",
-                    "description": "Sales Organization"
-                },
-                "distributionchannel": {
-                    "type": "string",
-                    "title": "Distribution Channel",
-                    "description": "Distribution Channel"
-                },
-                "division": {
-                    "type": "string",
-                    "title": "Division",
-                    "description": "Division"
-                },
-                "customerpricingprocedure": {
-                    "type": "string",
-                    "title": "Customer Pricing Procedure",
-                    "description": "Customer Pricing Procedure"
-                },
-                "salesgroup": {
-                    "type": "string",
-                    "title": "Sales Group",
-                    "description": "Sales Group"
-                },
-                "salesoffice": {
-                    "type": "string",
-                    "title": "Sales Office",
-                    "description": "Sales Office"
-                },
-                "customerpricegroup": {
-                    "type": "string",
-                    "title": "Customer Price Group",
-                    "description": "Customer Price Group"
-                },
-                "customergroup": {
-                    "type": "string",
-                    "title": "Customer Group",
-                    "description": "Customer Group"
-                },
-                "itemorderprobabilityinpercent": {
-                    "type": "string",
-                    "title": "Item Order Probability In Percent",
-                    "description": "Item Order Probability In Percent"
+                    "title": "Bank Country Key"
                 },
                 "customeraccountassignmentgroup": {
                     "type": "string",
-                    "title": "Customer Account Assignment Group",
-                    "description": "Customer Account Assignment Group"
+                    "title": "Customer Account Assignment Group"
+                },
+                "reconciliationaccount": {
+                    "type": "string",
+                    "title": "Reconciliation Account"
+                },
+                "PaymentTerms": {
+                    "type": "string",
+                    "title": "Payment Terms"
+                },
+                "paymentterms": {
+                    "type": "string",
+                    "title": "Payment Terms (Input)"
+                },
+                "salesorganization": {
+                    "type": "string",
+                    "title": "Sales Organization"
+                },
+                "DistributionChannel": {
+                    "type": "string",
+                    "title": "Distribution Channel"
+                },
+                "Division": {
+                    "type": "string",
+                    "title": "Division"
+                },
+                "customerpricingprocedure": {
+                    "type": "string",
+                    "title": "Customer Pricing Procedure"
+                },
+                "salesgroup": {
+                    "type": "string",
+                    "title": "Sales Group"
+                },
+                "salesoffice": {
+                    "type": "string",
+                    "title": "Sales Office"
+                },
+                "customerpricegroup": {
+                    "type": "string",
+                    "title": "Customer Price Group"
+                },
+                "CustomerGroup": {
+                    "type": "string",
+                    "title": "Customer Group"
+                },
+                "itemorderprobabilityinpercent": {
+                    "type": "string",
+                    "title": "Item Order Probability (%)"
+                },
+                "customeraccountgroup": {
+                    "type": "string",
+                    "title": "Customer Account Group"
                 },
                 "pricelisttype": {
                     "type": "string",
-                    "title": "Price List Type",
-                    "description": "Price List Type"
+                    "title": "Price List Type"
                 },
                 "shippingcondition": {
                     "type": "string",
-                    "title": "Shipping Condition",
-                    "description": "Shipping Condition"
+                    "title": "Shipping Condition"
                 },
                 "incotermsclassification": {
                     "type": "string",
-                    "title": "Incoterms Classification",
-                    "description": "Incoterms Classification"
+                    "title": "Incoterms Classification"
+                },
+                "Incoterms": {
+                    "type": "string",
+                    "title": "Incoterms"
                 },
                 "incotermstransferlocation": {
                     "type": "string",
-                    "title": "Incoterms Transfer Location",
-                    "description": "Incoterms Transfer Location"
+                    "title": "Incoterms Transfer Location"
                 },
                 "customerpaymentterms": {
                     "type": "string",
-                    "title": "Customer Payment Terms",
-                    "description": "Customer Payment Terms"
+                    "title": "Customer Payment Terms"
                 },
                 "salesdistrict": {
                     "type": "string",
-                    "title": "Sales District",
-                    "description": "Sales District"
+                    "title": "Sales District"
                 },
                 "ordercombinationisallowed": {
                     "type": "boolean",
-                    "title": "Order Combination Is Allowed",
-                    "description": "Order Combination Is Allowed"
+                    "title": "Order Combination Allowed"
                 },
                 "currency": {
                     "type": "string",
-                    "title": "Currency",
-                    "description": "Currency"
+                    "title": "Currency"
+                },
+                "partnerfunction": {
+                    "type": "string",
+                    "title": "Partner Function"
+                },
+                "bpcustomernumber": {
+                    "type": "string",
+                    "title": "BP Customer Number"
+                },
+                "departurecountry": {
+                    "type": "string",
+                    "title": "Departure Country"
+                },
+                "customertaxcategory": {
+                    "type": "string",
+                    "title": "Customer Tax Category"
+                },
+                "customertaxclassification": {
+                    "type": "string",
+                    "title": "Customer Tax Classification"
+                },
+                "createdBy": {
+                    "type": "string",
+                    "title": "Created By"
                 },
                 "rejectReason": {
                     "type": "string",
                     "title": "Reject Resaon",
                     "description": "Reject Resaon"
-                },
-                "partnerfunction": {
-                    "type": "string",
-                    "title": "Partner Function",
-                    "description": "Partner Function"
-                },
-                "bpcustomernumber": {
-                    "type": "string",
-                    "title": "BP Customer Number",
-                    "description": "BP Customer Number"
-                },
-                "departurecountry": {
-                    "type": "string",
-                    "title": "Departure Country",
-                    "description": "Departure Country"
-                },
-                "customertaxcategory": {
-                    "type": "string",
-                    "title": "Customer Tax Category",
-                    "description": "Customer Tax Category"
-                },
-                "customertaxclassification": {
-                    "type": "string",
-                    "title": "Customer Tax Classification",
-                    "description": "Customer Tax Classification"
-                },
-                "approved": {
-                    "type": "boolean",
-                    "title": "Approved",
-                    "description": "Approval status"
                 }
             }
         }
